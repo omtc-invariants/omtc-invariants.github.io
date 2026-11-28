@@ -243,3 +243,39 @@
     }
 
 }
+.photo-marquee {
+    overflow: hidden;
+    margin: 2vw 0;
+    padding: 24px 0;
+    background: #ffffff;
+}
+
+.photo-marquee-track {
+    display: flex;
+    width: max-content;
+    gap: 18px;
+    animation: photo-marquee-scroll 30s linear infinite;
+    animation-play-state: running;
+    transition: 1.2s ease;
+}
+
+.photo-marquee-track img {
+    display: block;
+    width: 60vw;
+    height: 40vw;
+    max-height: 60vh;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.photo-marquee:hover .photo-marquee-track {
+    animation-play-state: paused;
+}
+
+@keyframes photo-marquee-scroll {
+    to { transform: translateX(-50%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .photo-marquee-track { animation: none; }
+}
