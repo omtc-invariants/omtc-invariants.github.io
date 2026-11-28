@@ -17,6 +17,14 @@ h2 {
   font-weight: 400;
   font-style: normal;
 }
+
+.teamphoto {
+    user-select: none; 
+    pointer-events: none;
+    -webkit-user-select: none;
+    -ms-user-select: none;
+}
+
 /* @media screen and (max-width: 900px) {
   ul.sidenav {
     width: 100%;
@@ -160,7 +168,7 @@ mark.question {
 }
 
 .texttable th, td {
-    padding: 1.5vw 1.5vw;
+    padding: 1vw 1vw;
     text-align: center;
 }
 
@@ -207,5 +215,16 @@ mark.question {
 
   .pdftable td img {
       width: 4vw;
+  }
+
+  .texttable{
+     width: 80vw;
+  }
+
+  .texttable td div{
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 2vw;
   }
 }

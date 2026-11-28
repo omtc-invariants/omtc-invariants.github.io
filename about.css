@@ -1,10 +1,3 @@
-.teamphoto {
-    user-select: none; 
-    pointer-events: none;
-    -webkit-user-select: none;
-    -ms-user-select: none;
-}
-
 .fullteamphoto {
     width: 600px;
     margin-top: 2vw;

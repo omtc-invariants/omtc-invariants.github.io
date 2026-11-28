@@ -8,6 +8,10 @@
     background-color: #e9edfd;
 }
 
+#info-table {
+    width: 67%;
+}
+
 #key-dates{
     padding: 0.5vw 4vw 0.5vw calc(19.4px + 2.5vw);
     background-color: #e9edfd; 
@@ -70,6 +74,10 @@ h1{
 
     #logistics {
         padding-left: 4vw;
+    }
+
+    #info-table {
+        width: 90%;
     }
 
     #key-dates{

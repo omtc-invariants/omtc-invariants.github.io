@@ -241,22 +241,20 @@
     .gallery-cell.is-selected .realcell {
         transform: scale(1.25);
     }
-
 }
 .photo-marquee {
     overflow: hidden;
     margin: 2vw 0;
-    padding: 24px 0;
+    padding: 1vw 0;
     background: #ffffff;
 }
 
 .photo-marquee-track {
     display: flex;
     width: max-content;
-    gap: 18px;
+    gap: 2vw;
     animation: photo-marquee-scroll 30s linear infinite;
     animation-play-state: running;
-    transition: 1.2s ease;
 }
 
 .photo-marquee-track img {
