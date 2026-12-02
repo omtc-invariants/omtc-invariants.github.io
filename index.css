@@ -63,6 +63,15 @@
     font-size: 15px;
 }
 
+#toregisterbutton{
+    margin-top: 2vw;
+    text-align: center;
+}
+
+#toregisterbutton .buttonlink{
+    font-size: 18px;
+}
+
 .alert .responsiveleft{
     margin: 0 40px;
     text-align: center;
